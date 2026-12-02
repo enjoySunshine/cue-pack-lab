@@ -1,0 +1,41 @@
+{
+  "name": "cue-pack-lab",
+  "version": "4.0.0",
+  "description": "Cue pack layout",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "geobuf2json": "bin/geobuf2json.js",
+    "json2geobuf": "bin/json2geobuf.js",
+    "shp2geobuf": "bin/shp2geobuf.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "encode.js",
+    "decode.js",
+    "index.js",
+    "dist",
+    "bin",
+    "geobuf.proto"
+  ],
+  "keywords": [
+    "geographic",
+    "data",
+    "buffer",
+    "protobuf",
+    "format",
+    "compression",
+    "geojson",
+    "topojson"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "@mapbox/geojson-fixtures": "^2.0.0"
+  },
+  "dependencies": {
+    "pbf": "^4.0.1",
+    "shapefile": "~0.6.6"
+  }
+}
